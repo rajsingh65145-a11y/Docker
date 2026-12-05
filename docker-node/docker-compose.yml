@@ -1,0 +1,16 @@
+version: '29.10.1'
+
+services:
+  postgres:
+  image: postgres # docker hub
+  ports:
+   - "5432:5432"
+  environment:
+   POSTGRES_USER: postgres
+   POSTGRES_PASSWORD: postgres
+   POSTGRES_DB: review
+
+redis:
+  image: redis # docker hub
+  ports:
+   - "6379:6379"
